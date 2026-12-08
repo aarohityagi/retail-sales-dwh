@@ -1,0 +1,48 @@
+product_id,product_name,category,sub_category,unit_cost
+P001,Smartphone X1,Electronics, Phones,16147.20
+ P002 , Smartphone Lite ,electronics,Phones,8468.91
+P003, Flagship Pro ,Electronics, Phones,"$39,483.24"
+P004,Laptop Air 13,Electronics, Laptops,"$32,068.05"
+P005,Laptop Pro 15,Electronics,laptops,54092.78
+P006,Gaming Laptop G5,ELECTRONICS,laptops,60384.09
+P007,Wireless Earbuds,ELECTRONICS, Audio,"$2,783.17"
+P008,Bluetooth Speaker,electronics,Audio,1909.17
+p009,Studio Headphones,electronics,Audio,"$6,119.07"
+P010,Ergo Office Chair,FURNITURE,Chairs,5429.01
+p011,Visitor Chair,FURNITURE, Chairs,2204.79
+ P012 ,Gaming Chair,Furniture,Chairs,"$7,831.65"
+P013,Standing Desk,furniture,Tables,"$11,592.71"
+ P014 ,Coffee Table,furniture,Tables,3655.46
+P015,Study Table,FURNITURE,tables,"$4,631.58"
+ P016 ,Bookshelf,Furniture,Storage,4371.15
+P017,Filing Cabinet,Furniture,storage,"$3,723.45"
+P018,Wardrobe,Furniture, Storage,10229.49
+P019,Air Fryer,appliances,Kitchen,"$5,217.40"
+P020,Mixer Grinder,appliances, Kitchen,2767.85
+P021,Microwave,APPLIANCES, Kitchen,6887.05
+P022,Split AC 1.5T,APPLIANCES,Cooling,"$22,343.54"
+P023,Tower Fan,appliances,Cooling,3427.48
+P024, Air Cooler ,appliances,Cooling,4981.53
+P025,Robot Vacuum,APPLIANCES, Cleaning,"$12,523.12"
+ P026 ,Vacuum Cleaner,APPLIANCES,Cleaning,"$6,945.85"
+P027,Steam Mop,APPLIANCES,cleaning,4268.33
+P028,A4 Paper Ream,Stationery, Paper,205.52
+P029,Notebook Pack,Stationery,paper,247.99
+p030,Sticky Notes,Stationery, Paper,$124.80
+p031,Gel Pen Box,Stationery, Writing,$175.35
+P032,Marker Set,STATIONERY, Writing,240.65
+P033,Fountain Pen,Stationery,Writing,726.26
+P034,Desk Organizer,Stationery,Organizers,$566.77
+ P035 , File Folder Set ,STATIONERY, Organizers,402.05
+ P036 ,Planner 2024,Stationery,organizers,$520.82
+ P037 ,USB-C Cable,Accessories,cables,310.48
+P038,HDMI Cable,accessories,cables,$487.76
+P039,Charging Dock,ACCESSORIES,Cables,"$1,432.48"
+P040,Laptop Backpack,ACCESSORIES,Bags,1675.17
+P041, Messenger Bag ,Accessories, Bags,1526.36
+ P042 ,Travel Duffel,ACCESSORIES, Bags,2136.37
+P043,Wireless Mouse,accessories,peripherals,642.26
+P044,Mechanical Keyboard,ACCESSORIES, Peripherals,"$2,926.41"
+ P045 ,Webcam HD,Accessories,peripherals,1855.13
+P005,Laptop Pro 15,Electronics,laptops,54092.78
+ P035 , File Folder Set ,STATIONERY, Organizers,402.05

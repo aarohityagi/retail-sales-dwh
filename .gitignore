@@ -1,0 +1,7 @@
+warehouse/*.db
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Keep data/raw and data/exports committed so the project is reproducible and
+# Tableau Public users can connect straight to the CSVs.

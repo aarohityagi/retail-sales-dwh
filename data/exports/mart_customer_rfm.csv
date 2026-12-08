@@ -1,0 +1,528 @@
+customer_key,customer_id,customer_name,customer_type,last_order_date,recency_days,frequency,monetary,r_score,f_score,m_score,rfm_segment
+79,C0080,Rahul Bose,Startup,2022-01-07,1090,1,15975.0,1,1,1,Hibernating
+366,C0367,Riya Saxena,Startup,2022-01-07,1090,1,17026.88,1,1,1,Hibernating
+77,C0078,Isha Iyer,Startup,2022-01-11,1086,2,45328.93,1,1,1,Hibernating
+40,C0041,Ishaan Bose,Startup,2022-01-12,1085,1,95847.57,1,1,2,Hibernating
+164,C0165,Riya Rao,Consumer,2022-01-13,1084,1,38362.17,1,1,1,Hibernating
+206,C0207,Rahul Saxena,Consumer,2022-02-02,1064,1,6846.35,1,1,1,Hibernating
+137,C0138,Meera Rao,Corporate,2022-02-05,1061,1,7756.92,1,1,1,Hibernating
+516,C0517,Kabir Mehta,Consumer,2022-02-06,1060,2,158863.86,1,1,3,Hibernating
+160,C0161,Sneha Bose,Consumer,2022-02-09,1057,3,19531.69,1,1,1,Hibernating
+529,C0530,Rohan Khan,Corporate,2022-02-11,1055,1,24344.36,1,1,1,Hibernating
+399,C0400,Riya Shah,Corporate,2022-02-15,1051,1,103721.93,1,1,2,Hibernating
+154,C0155,Vivaan Jain,Consumer,2022-02-23,1043,3,25516.75,1,1,1,Hibernating
+338,C0339,Vivaan Singh,Startup,2022-03-08,1030,2,28769.3,1,1,1,Hibernating
+490,C0491,Vivaan Verma,Consumer,2022-03-08,1030,5,108519.46,1,2,2,Hibernating
+325,C0326,Nikhil Saxena,Corporate,2022-03-13,1025,1,5121.45,1,1,1,Hibernating
+223,C0224,Ananya Khan,Corporate,2022-03-15,1023,2,15584.82,1,1,1,Hibernating
+256,C0257,Neha Sharma,Corporate,2022-03-20,1018,1,11247.9,1,1,1,Hibernating
+252,C0253,Riya Das,Corporate,2022-03-23,1015,2,20228.62,1,1,1,Hibernating
+161,C0162,Saanvi Patel,Corporate,2022-03-31,1007,1,6818.28,1,1,1,Hibernating
+63,C0064,Vivaan Iyer,Consumer,2022-04-04,1003,3,35314.9,1,2,1,Hibernating
+510,C0511,Kavya Joshi,Corporate,2022-04-07,1000,3,52254.6,1,2,2,Hibernating
+130,C0131,Neha Reddy,Consumer,2022-04-08,999,2,94369.89,1,1,2,Hibernating
+119,C0120,Priya Iyer,Consumer,2022-04-10,997,30,528601.67,1,5,5,At Risk
+54,C0055,Meera Sharma,Startup,2022-04-20,987,3,70533.29,1,2,2,Hibernating
+9,C0010,Saanvi Joshi,Startup,2022-04-22,985,1,2424.0,1,1,1,Hibernating
+147,C0148,Aditya Jain,Startup,2022-04-23,984,2,22040.18,1,1,1,Hibernating
+300,C0301,Tara Mehta,Corporate,2022-04-25,982,2,17580.22,1,1,1,Hibernating
+23,C0024,Priya Kumar,Startup,2022-04-25,982,5,84890.99,1,2,2,Hibernating
+489,C0490,Meera Mehta,Consumer,2022-04-27,980,1,38052.51,1,1,1,Hibernating
+544,C0545,Tara Khan,Startup,2022-04-27,980,16,268859.52,1,4,4,At Risk
+504,C0505,Riya Kumar,Corporate,2022-05-01,976,6,253239.93,1,3,4,At Risk
+30,C0031,Rahul Khan,Corporate,2022-05-06,971,2,18445.56,1,1,1,Hibernating
+155,C0156,Rohan Patel,Startup,2022-05-06,971,5,118034.82,1,2,2,Hibernating
+86,C0087,Kabir Sharma,Startup,2022-05-09,968,1,28518.4,1,1,1,Hibernating
+430,C0431,Arjun Joshi,Corporate,2022-05-12,965,7,76062.97,1,3,2,At Risk
+477,C0478,Neha Kumar,Consumer,2022-05-13,964,1,17584.92,1,1,1,Hibernating
+251,C0252,Sneha Gupta,Startup,2022-05-16,961,9,203901.66,1,3,3,At Risk
+78,C0079,Rahul Sharma,Corporate,2022-05-20,957,11,311725.09,1,4,4,At Risk
+505,C0506,Tara Nair,Startup,2022-05-22,955,13,193038.27,1,4,3,At Risk
+444,C0445,Saanvi Saxena,Consumer,2022-06-08,938,1,53899.58,1,1,2,Hibernating
+418,C0419,Riya Shah,Corporate,2022-06-10,936,4,28132.42,1,2,1,Hibernating
+313,C0314,Ananya Shah,Startup,2022-06-11,935,4,51331.92,1,2,2,Hibernating
+467,C0468,Isha Bose,Consumer,2022-06-17,929,1,17459.0,1,1,1,Hibernating
+355,C0356,Sneha Shah,Corporate,2022-06-17,929,6,234034.98,1,3,3,At Risk
+144,C0145,Sneha Patel,Consumer,2022-06-21,925,18,263914.75,1,4,4,At Risk
+254,C0255,Aditya Chopra,Startup,2022-06-30,916,11,220034.61,1,3,3,At Risk
+537,C0538,Aditya Joshi,Consumer,2022-07-04,912,3,75447.54,1,2,2,Hibernating
+16,C0017,Ananya Khan,Consumer,2022-07-12,904,15,297954.19,1,4,4,At Risk
+99,C0100,Rohan Singh,Consumer,2022-07-14,902,1,25668.61,1,1,1,Hibernating
+511,C0512,Aditya Bose,Corporate,2022-07-14,902,7,238524.1,1,3,3,At Risk
+184,C0185,Ananya Saxena,Consumer,2022-07-18,898,13,162872.06,1,4,3,At Risk
+258,C0259,Meera Bose,Startup,2022-07-20,896,8,229186.4,1,3,3,At Risk
+249,C0250,Isha Joshi,Startup,2022-08-02,883,1,23261.48,1,1,1,Hibernating
+111,C0112,Kavya Mehta,Corporate,2022-08-08,877,11,300164.22,1,4,4,At Risk
+388,C0389,Kabir Malhotra,Startup,2022-08-13,872,1,7771.48,1,1,1,Hibernating
+452,C0453,Meera Sharma,Corporate,2022-08-25,860,7,108552.61,1,3,2,At Risk
+167,C0168,Ananya Gupta,Startup,2022-09-03,851,2,13462.96,1,1,1,Hibernating
+572,C0573,Arjun Singh,Consumer,2022-09-07,847,3,144871.73,1,2,3,Hibernating
+449,C0450,Ishaan Sharma,Startup,2022-09-09,845,15,540277.96,1,4,5,At Risk
+176,C0177,Ishaan Patel,Corporate,2022-09-10,844,27,771788.01,1,5,5,At Risk
+274,C0275,Rahul Kumar,Startup,2022-09-22,832,10,371373.57,1,3,4,At Risk
+238,C0239,Kabir Chopra,Corporate,2022-09-24,830,3,102705.1,1,2,2,Hibernating
+64,C0065,Tara Das,Corporate,2022-09-24,830,3,161547.73,1,2,3,Hibernating
+61,C0062,Rohan Sharma,Consumer,2022-09-25,829,3,75808.03,1,2,2,Hibernating
+577,C0578,Ananya Iyer,Consumer,2022-10-03,821,6,211768.43,1,3,3,At Risk
+68,C0069,Diya Jain,Startup,2022-10-05,819,1,31471.52,1,1,1,Hibernating
+141,C0142,Aditya Shah,Startup,2022-10-08,816,1,22479.36,1,1,1,Hibernating
+445,C0446,Neha Shah,Corporate,2022-10-08,816,1,52909.96,1,1,2,Hibernating
+91,C0092,Nikhil Gupta,Consumer,2022-10-24,800,15,218377.77,1,4,3,At Risk
+365,C0366,Vivaan Rao,Consumer,2022-10-28,796,52,1049275.56,1,5,5,At Risk
+470,C0471,Rohan Singh,Corporate,2022-10-30,794,9,107065.37,1,3,2,At Risk
+491,C0492,Priya Rao,Corporate,2022-11-19,774,3,20267.54,1,1,1,Hibernating
+394,C0395,Rohan Nair,Consumer,2022-11-23,770,15,281708.85,1,4,4,At Risk
+447,C0448,Nikhil Mehta,Consumer,2022-11-29,764,1,8704.93,1,1,1,Hibernating
+125,C0126,Ananya Malhotra,Consumer,2022-12-05,758,7,61210.88,1,3,2,At Risk
+479,C0480,Sneha Nair,Startup,2022-12-10,753,14,404012.52,1,4,4,At Risk
+519,C0520,Sneha Singh,Consumer,2022-12-16,747,3,126377.7,1,2,2,Hibernating
+42,C0043,Vivaan Joshi,Startup,2022-12-18,745,14,210741.14,1,4,3,At Risk
+267,C0268,Nikhil Sharma,Startup,2022-12-25,738,13,147590.09,1,4,3,At Risk
+304,C0305,Vivaan Kumar,Consumer,2022-12-26,737,1,1818.72,1,1,1,Hibernating
+216,C0217,Arjun Sharma,Corporate,2022-12-29,734,9,185276.5,1,3,3,At Risk
+290,C0291,Vivaan Nair,Consumer,2023-01-01,731,2,33399.44,1,1,1,Hibernating
+48,C0049,Priya Malhotra,Startup,2023-01-01,731,4,164748.33,1,2,3,Hibernating
+538,C0539,Vivaan Singh,Startup,2023-01-03,729,11,174390.71,1,3,3,At Risk
+294,C0295,Rahul Iyer,Startup,2023-01-06,726,3,169936.41,1,2,3,Hibernating
+316,C0317,Rahul Saxena,Corporate,2023-01-07,725,4,38357.98,1,2,1,Hibernating
+545,C0546,Tara Shah,Corporate,2023-01-08,724,1,7792.13,1,1,1,Hibernating
+583,C0584,Priya Saxena,Startup,2023-01-09,723,11,248930.1,1,3,4,At Risk
+87,C0088,Isha Das,Corporate,2023-01-19,713,1,3180.56,1,1,1,Hibernating
+521,C0522,Tara Rao,Corporate,2023-01-24,708,2,3494.18,1,1,1,Hibernating
+493,C0494,Ananya Patel,Corporate,2023-01-29,703,1,14361.82,1,1,1,Hibernating
+416,C0417,Nikhil Singh,Corporate,2023-01-30,702,4,96964.87,1,2,2,Hibernating
+225,C0226,Riya Sharma,Corporate,2023-02-02,699,29,615936.24,1,5,5,At Risk
+215,C0216,Vivaan Rao,Corporate,2023-02-06,695,2,46996.0,1,1,1,Hibernating
+580,C0581,Rahul Kumar,Startup,2023-02-06,695,4,55108.39,1,2,2,Hibernating
+157,C0158,Arjun Khan,Consumer,2023-02-09,692,15,153704.87,1,4,3,At Risk
+471,C0472,Ishaan Malhotra,Consumer,2023-02-14,687,21,340006.07,1,4,4,At Risk
+432,C0433,Rahul Mehta,Corporate,2023-02-15,686,23,474367.27,1,5,4,At Risk
+192,C0193,Nikhil Malhotra,Consumer,2023-02-17,684,2,20020.75,1,1,1,Hibernating
+336,C0337,Nikhil Joshi,Consumer,2023-02-18,683,4,82940.84,1,2,2,Hibernating
+594,C0595,Rahul Reddy,Corporate,2023-03-01,672,9,198144.27,1,3,3,At Risk
+32,C0033,Sneha Malhotra,Startup,2023-03-02,671,5,29541.23,1,2,1,Hibernating
+454,C0455,Arjun Khan,Corporate,2023-03-04,669,63,1242990.04,1,5,5,At Risk
+408,C0409,Ishaan Reddy,Startup,2023-03-10,663,62,1098483.33,1,5,5,At Risk
+317,C0318,Aarav Mehta,Startup,2023-03-13,660,5,64563.41,1,2,2,Hibernating
+391,C0392,Aditya Chopra,Corporate,2023-04-03,639,13,312910.45,1,4,4,At Risk
+242,C0243,Neha Gupta,Corporate,2023-04-14,628,14,275644.78,2,4,4,At Risk
+171,C0172,Ishaan Chopra,Corporate,2023-04-26,616,1,8933.27,2,1,1,Hibernating
+80,C0081,Aditya Chopra,Startup,2023-04-29,613,3,55382.63,2,2,2,Hibernating
+224,C0225,Ananya Kumar,Consumer,2023-04-30,612,8,137464.72,2,3,3,At Risk
+357,C0358,Aarav Gupta,Startup,2023-05-05,607,3,28867.63,2,1,1,Hibernating
+500,C0501,Nikhil Nair,Consumer,2023-05-05,607,3,31886.8,2,2,1,Hibernating
+503,C0504,Isha Mehta,Corporate,2023-05-06,606,3,78639.7,2,2,2,Hibernating
+390,C0391,Ananya Bose,Consumer,2023-05-07,605,11,168873.74,2,3,3,At Risk
+587,C0588,Arjun Bose,Corporate,2023-05-07,605,23,456560.14,2,5,4,At Risk
+497,C0498,Aarav Malhotra,Corporate,2023-05-13,599,36,606209.87,2,5,5,At Risk
+20,C0021,Nikhil Rao,Startup,2023-05-15,597,15,241350.73,2,4,3,At Risk
+415,C0416,Meera Reddy,Startup,2023-05-24,588,6,66082.67,2,2,2,Hibernating
+71,C0072,Diya Saxena,Startup,2023-05-26,586,2,9935.68,2,1,1,Hibernating
+595,C0596,Rohan Patel,Corporate,2023-05-29,583,3,72901.39,2,2,2,Hibernating
+255,C0256,Diya Nair,Corporate,2023-06-02,579,6,194400.08,2,3,3,At Risk
+368,C0369,Arjun Verma,Startup,2023-06-03,578,1,9626.01,2,1,1,Hibernating
+198,C0199,Ishaan Singh,Consumer,2023-06-05,576,3,51460.9,2,2,2,Hibernating
+350,C0351,Aditya Malhotra,Corporate,2023-06-11,570,6,183107.6,2,3,3,At Risk
+92,C0093,Sneha Patel,Startup,2023-07-07,544,6,164154.33,2,3,3,At Risk
+41,C0042,Riya Malhotra,Corporate,2023-07-28,523,10,159070.38,2,3,3,At Risk
+265,C0266,Sneha Joshi,Consumer,2023-07-30,521,12,246462.86,2,4,4,At Risk
+342,C0343,Kabir Khan,Startup,2023-07-31,520,13,306863.26,2,4,4,At Risk
+330,C0331,Meera Sharma,Startup,2023-08-03,517,7,238351.4,2,3,3,At Risk
+218,C0219,Ishaan Jain,Corporate,2023-08-03,517,11,207317.44,2,3,3,At Risk
+348,C0349,Nikhil Khan,Startup,2023-08-05,515,5,115268.73,2,2,2,Hibernating
+95,C0096,Kavya Nair,Corporate,2023-08-13,507,9,104803.95,2,3,2,At Risk
+120,C0121,Vivaan Iyer,Startup,2023-08-15,505,2,75274.04,2,1,2,Hibernating
+195,C0196,Tara Khan,Consumer,2023-08-15,505,6,182776.69,2,3,3,At Risk
+122,C0123,Sneha Kumar,Corporate,2023-08-21,499,3,75991.12,2,2,2,Hibernating
+492,C0493,Meera Jain,Corporate,2023-08-25,495,25,440050.21,2,5,4,At Risk
+7,C0008,Diya Verma,Corporate,2023-09-01,488,15,343030.0,2,4,4,At Risk
+248,C0249,Nikhil Patel,Consumer,2023-09-04,485,1,5965.32,2,1,1,Hibernating
+35,C0036,Aarav Malhotra,Corporate,2023-09-05,484,9,149681.41,2,3,3,At Risk
+177,C0178,Saanvi Saxena,Startup,2023-09-10,479,47,1039316.96,2,5,5,At Risk
+517,C0518,Rohan Kumar,Consumer,2023-09-12,477,1,40373.97,2,1,1,Hibernating
+219,C0220,Vivaan Joshi,Startup,2023-09-14,475,14,269739.52,2,4,4,At Risk
+469,C0470,Sneha Singh,Consumer,2023-09-24,465,4,86129.74,2,2,2,Hibernating
+385,C0386,Sneha Kumar,Corporate,2023-10-02,457,7,96156.3,2,3,2,At Risk
+283,C0284,Saanvi Das,Startup,2023-10-02,457,9,71362.14,2,3,2,At Risk
+270,C0271,Nikhil Mehta,Consumer,2023-10-03,456,3,60232.62,2,2,2,Hibernating
+326,C0327,Saanvi Kumar,Corporate,2023-10-05,454,5,128956.43,2,2,3,Hibernating
+173,C0174,Aarav Kumar,Consumer,2023-10-06,453,9,77677.36,2,3,2,At Risk
+524,C0525,Aarav Iyer,Corporate,2023-10-11,448,33,604368.88,2,5,5,At Risk
+547,C0548,Saanvi Iyer,Corporate,2023-10-16,443,7,126765.46,2,3,3,At Risk
+27,C0028,Vivaan Malhotra,Corporate,2023-10-17,442,10,130338.41,2,3,3,At Risk
+396,C0397,Neha Mehta,Consumer,2023-10-19,440,3,31463.72,2,2,1,Hibernating
+257,C0258,Aarav Joshi,Startup,2023-10-21,438,6,70250.91,2,3,2,At Risk
+84,C0085,Aditya Shah,Corporate,2023-10-21,438,8,222262.48,2,3,3,At Risk
+522,C0523,Rahul Das,Corporate,2023-10-23,436,8,192900.85,2,3,3,At Risk
+247,C0248,Ishaan Nair,Corporate,2023-10-28,431,3,4048.72,2,1,1,Hibernating
+321,C0322,Nikhil Nair,Startup,2023-11-03,425,10,249704.15,2,3,4,At Risk
+264,C0265,Rohan Khan,Startup,2023-11-04,424,5,35462.11,2,2,1,Hibernating
+308,C0309,Ishaan Verma,Consumer,2023-11-04,424,5,72313.98,2,2,2,Hibernating
+222,C0223,Diya Kumar,Startup,2023-11-06,422,21,633965.08,2,4,5,At Risk
+36,C0037,Rahul Iyer,Corporate,2023-11-09,419,6,133045.67,2,3,3,At Risk
+381,C0382,Sneha Das,Consumer,2023-11-09,419,10,149488.9,2,3,3,At Risk
+584,C0585,Ananya Joshi,Consumer,2023-11-10,418,2,3571.18,2,1,1,Hibernating
+282,C0283,Rohan Malhotra,Corporate,2023-11-15,413,35,994868.17,2,5,5,At Risk
+293,C0294,Diya Saxena,Consumer,2023-11-18,410,2,151495.73,2,1,3,Hibernating
+89,C0090,Meera Das,Startup,2023-11-24,404,1,25457.57,2,1,1,Hibernating
+292,C0293,Isha Bose,Startup,2023-11-25,403,32,317000.82,2,5,4,At Risk
+439,C0440,Tara Khan,Consumer,2023-11-28,400,3,188174.2,2,2,3,Hibernating
+25,C0026,Isha Shah,Startup,2023-12-04,394,2,17363.8,2,1,1,Hibernating
+446,C0447,Rohan Patel,Startup,2023-12-05,393,5,82800.92,2,2,2,Hibernating
+550,C0551,Arjun Malhotra,Corporate,2023-12-09,389,41,759459.9,2,5,5,At Risk
+136,C0137,Isha Singh,Consumer,2023-12-14,384,12,290675.33,2,4,4,At Risk
+182,C0183,Aarav Mehta,Consumer,2023-12-15,383,4,73396.14,2,2,2,Hibernating
+422,C0423,Vivaan Nair,Consumer,2023-12-27,371,7,103093.85,2,3,2,At Risk
+551,C0552,Arjun Sharma,Consumer,2023-12-29,369,19,502583.4,2,4,4,At Risk
+502,C0503,Riya Khan,Corporate,2023-12-30,368,11,170686.31,2,3,3,At Risk
+404,C0405,Aarav Chopra,Consumer,2024-01-02,365,3,86688.14,2,2,2,Hibernating
+261,C0262,Aarav Sharma,Startup,2024-01-05,362,7,115009.32,2,3,2,At Risk
+419,C0420,Tara Reddy,Startup,2024-01-07,360,1,10664.07,2,1,1,Hibernating
+98,C0099,Diya Das,Startup,2024-01-07,360,4,61516.54,2,2,2,Hibernating
+356,C0357,Diya Singh,Startup,2024-01-10,357,58,1359212.62,2,5,5,At Risk
+461,C0462,Sneha Gupta,Startup,2024-01-11,356,10,225145.82,2,3,3,At Risk
+172,C0173,Arjun Joshi,Consumer,2024-01-13,354,11,412911.21,2,4,4,At Risk
+4,C0005,Ananya Singh,Consumer,2024-01-13,354,13,391532.11,2,4,4,At Risk
+466,C0467,Tara Saxena,Consumer,2024-01-13,354,33,645341.77,2,5,5,At Risk
+237,C0238,Kavya Patel,Consumer,2024-01-13,354,50,838843.48,2,5,5,At Risk
+591,C0592,Arjun Patel,Startup,2024-01-24,343,3,11028.3,2,1,1,Hibernating
+103,C0104,Neha Patel,Startup,2024-01-29,338,11,282967.42,2,3,4,At Risk
+579,C0580,Nikhil Chopra,Consumer,2024-02-01,335,13,218321.93,2,4,3,At Risk
+289,C0290,Arjun Khan,Corporate,2024-02-03,333,2,9182.97,2,1,1,Hibernating
+72,C0073,Sneha Gupta,Consumer,2024-02-09,327,4,119574.02,2,2,2,Hibernating
+201,C0202,Sneha Das,Consumer,2024-02-13,323,5,146048.35,2,2,3,Hibernating
+124,C0125,Aditya Nair,Consumer,2024-02-28,308,4,149537.32,2,2,3,Hibernating
+464,C0465,Rohan Chopra,Consumer,2024-02-29,307,8,250023.26,2,3,4,At Risk
+90,C0091,Riya Sharma,Startup,2024-02-29,307,17,488509.5,2,4,4,At Risk
+121,C0122,Saanvi Patel,Startup,2024-03-01,306,4,162618.65,2,2,3,Hibernating
+429,C0430,Diya Chopra,Startup,2024-03-02,305,36,525773.2,2,5,5,At Risk
+62,C0063,Aditya Mehta,Startup,2024-03-03,304,3,25027.59,2,1,1,Hibernating
+187,C0188,Priya Jain,Corporate,2024-03-03,304,25,569837.13,2,5,5,At Risk
+117,C0118,Aditya Verma,Corporate,2024-03-09,298,1,6498.0,2,1,1,Hibernating
+534,C0535,Saanvi Chopra,Startup,2024-03-10,297,1,8896.42,2,1,1,Hibernating
+193,C0194,Riya Singh,Corporate,2024-03-10,297,6,117891.09,2,3,2,At Risk
+453,C0454,Riya Iyer,Corporate,2024-03-12,295,1,13158.06,2,1,1,Hibernating
+230,C0231,Sneha Rao,Consumer,2024-03-19,288,3,45283.07,2,2,1,Hibernating
+560,C0561,Arjun Das,Startup,2024-03-19,288,7,127950.9,2,3,3,At Risk
+58,C0059,Aditya Gupta,Startup,2024-03-24,283,1,3197.5,2,1,1,Hibernating
+76,C0077,Isha Malhotra,Corporate,2024-04-01,275,3,31958.5,2,2,1,Hibernating
+151,C0152,Riya Reddy,Startup,2024-04-05,271,12,209013.14,2,4,3,At Risk
+306,C0307,Arjun Malhotra,Consumer,2024-04-06,270,3,74748.62,2,2,2,Hibernating
+133,C0134,Priya Gupta,Startup,2024-04-10,266,2,79346.36,2,1,2,Hibernating
+346,C0347,Tara Nair,Startup,2024-04-14,262,3,52369.66,2,2,2,Hibernating
+324,C0325,Aditya Saxena,Startup,2024-04-14,262,14,290301.48,2,4,4,At Risk
+377,C0378,Arjun Jain,Startup,2024-04-16,260,13,343793.26,3,4,4,Loyal
+116,C0117,Sneha Bose,Corporate,2024-04-18,258,3,187321.29,3,2,3,Potential Loyalists
+485,C0486,Aarav Nair,Consumer,2024-04-21,255,4,77306.4,3,2,2,Potential Loyalists
+475,C0476,Tara Saxena,Corporate,2024-04-23,253,6,206077.91,3,3,3,Potential Loyalists
+118,C0119,Tara Patel,Corporate,2024-04-27,249,9,321419.83,3,3,4,Potential Loyalists
+81,C0082,Ishaan Jain,Startup,2024-04-28,248,8,182838.73,3,3,3,Potential Loyalists
+400,C0401,Aarav Khan,Startup,2024-04-29,247,79,1498715.33,3,5,5,Loyal
+194,C0195,Diya Iyer,Startup,2024-05-04,242,1,487.01,3,1,1,Potential Loyalists
+168,C0169,Diya Reddy,Corporate,2024-05-13,233,12,286420.6,3,4,4,Loyal
+556,C0557,Kabir Sharma,Consumer,2024-05-15,231,1,39931.35,3,1,1,Potential Loyalists
+59,C0060,Nikhil Chopra,Corporate,2024-05-22,224,12,252448.96,3,4,4,Loyal
+287,C0288,Saanvi Khan,Corporate,2024-05-23,223,1,16962.48,3,1,1,Potential Loyalists
+200,C0201,Ishaan Iyer,Corporate,2024-05-26,220,3,20190.35,3,1,1,Potential Loyalists
+277,C0278,Tara Mehta,Corporate,2024-05-26,220,27,672776.44,3,5,5,Loyal
+354,C0355,Isha Verma,Corporate,2024-05-29,217,2,3467.65,3,1,1,Potential Loyalists
+372,C0373,Arjun Singh,Startup,2024-06-06,209,3,45695.39,3,2,1,Potential Loyalists
+487,C0488,Meera Shah,Consumer,2024-06-15,200,7,222069.49,3,3,3,Potential Loyalists
+456,C0457,Tara Verma,Consumer,2024-06-17,198,9,104990.27,3,3,2,Potential Loyalists
+305,C0306,Meera Gupta,Corporate,2024-06-19,196,2,60988.56,3,1,2,Potential Loyalists
+349,C0350,Aditya Patel,Consumer,2024-06-20,195,7,97791.9,3,3,2,Potential Loyalists
+85,C0086,Kavya Das,Consumer,2024-06-25,190,4,282302.29,3,2,4,Potential Loyalists
+22,C0023,Diya Saxena,Corporate,2024-06-26,189,13,209584.91,3,4,3,Loyal
+506,C0507,Saanvi Das,Corporate,2024-06-26,189,18,359072.07,3,4,4,Loyal
+523,C0524,Rohan Kumar,Corporate,2024-06-28,187,15,205939.92,3,4,3,Loyal
+410,C0411,Kabir Rao,Consumer,2024-07-03,182,34,764482.98,3,5,5,Loyal
+585,C0586,Rahul Das,Corporate,2024-07-04,181,8,295460.52,3,3,4,Potential Loyalists
+558,C0559,Ishaan Verma,Corporate,2024-07-06,179,12,206724.13,3,4,3,Loyal
+527,C0528,Aditya Nair,Consumer,2024-07-12,173,8,179167.31,3,3,3,Potential Loyalists
+221,C0222,Nikhil Khan,Corporate,2024-07-16,169,3,84616.97,3,2,2,Potential Loyalists
+299,C0300,Tara Saxena,Startup,2024-07-16,169,8,233030.92,3,3,3,Potential Loyalists
+188,C0189,Kabir Gupta,Startup,2024-07-19,166,1,19563.7,3,1,1,Potential Loyalists
+162,C0163,Neha Saxena,Consumer,2024-07-22,163,4,56540.68,3,2,2,Potential Loyalists
+378,C0379,Sneha Verma,Startup,2024-07-22,163,10,193490.01,3,3,3,Potential Loyalists
+291,C0292,Rohan Das,Consumer,2024-07-26,159,15,259286.75,3,4,4,Loyal
+541,C0542,Vivaan Kumar,Startup,2024-07-29,156,23,980381.18,3,5,5,Loyal
+578,C0579,Riya Mehta,Corporate,2024-07-31,154,19,548634.02,3,4,5,Loyal
+207,C0208,Rahul Rao,Corporate,2024-08-02,152,1,28677.36,3,1,1,Potential Loyalists
+286,C0287,Rahul Khan,Consumer,2024-08-02,152,14,322757.25,3,4,4,Loyal
+166,C0167,Rahul Patel,Corporate,2024-08-06,148,7,122257.27,3,3,2,Potential Loyalists
+28,C0029,Nikhil Verma,Startup,2024-08-06,148,9,385054.64,3,3,4,Potential Loyalists
+38,C0039,Nikhil Jain,Consumer,2024-08-08,146,4,107259.85,3,2,2,Potential Loyalists
+397,C0398,Vivaan Mehta,Startup,2024-08-10,144,16,269625.92,3,4,4,Loyal
+284,C0285,Neha Joshi,Corporate,2024-08-12,142,3,61982.1,3,2,2,Potential Loyalists
+315,C0316,Rohan Sharma,Consumer,2024-08-13,141,2,11708.92,3,1,1,Potential Loyalists
+146,C0147,Kavya Iyer,Corporate,2024-08-18,136,5,166565.47,3,2,3,Potential Loyalists
+70,C0071,Kavya Bose,Consumer,2024-08-20,134,1,25115.25,3,1,1,Potential Loyalists
+582,C0583,Nikhil Verma,Consumer,2024-08-20,134,2,28067.29,3,1,1,Potential Loyalists
+140,C0141,Riya Jain,Startup,2024-08-21,133,2,55779.52,3,1,2,Potential Loyalists
+24,C0025,Neha Khan,Corporate,2024-08-23,131,15,234680.44,3,4,3,Loyal
+421,C0422,Neha Mehta,Startup,2024-08-24,130,3,29059.84,3,1,1,Potential Loyalists
+56,C0057,Diya Saxena,Startup,2024-08-24,130,8,184114.15,3,3,3,Potential Loyalists
+15,C0016,Aarav Jain,Startup,2024-08-24,130,13,404371.31,3,4,4,Loyal
+104,C0105,Priya Kumar,Startup,2024-08-26,128,45,1207758.44,3,5,5,Loyal
+525,C0526,Ananya Saxena,Startup,2024-08-27,127,3,18176.83,3,1,1,Potential Loyalists
+375,C0376,Priya Das,Consumer,2024-08-28,126,10,191731.35,3,3,3,Potential Loyalists
+318,C0319,Vivaan Saxena,Startup,2024-08-28,126,20,438759.41,3,4,4,Loyal
+423,C0424,Aditya Shah,Startup,2024-09-03,120,4,133669.98,3,2,3,Potential Loyalists
+402,C0403,Sneha Jain,Startup,2024-09-07,116,4,81117.58,3,2,2,Potential Loyalists
+351,C0352,Rahul Joshi,Corporate,2024-09-09,114,7,157426.17,3,3,3,Potential Loyalists
+590,C0591,Vivaan Patel,Startup,2024-09-14,109,46,758699.13,3,5,5,Loyal
+312,C0313,Sneha Mehta,Consumer,2024-09-15,108,4,227605.64,3,2,3,Potential Loyalists
+514,C0515,Saanvi Rao,Corporate,2024-09-16,107,1,98937.12,3,1,2,Potential Loyalists
+407,C0408,Aditya Khan,Consumer,2024-09-19,104,15,328736.44,3,4,4,Loyal
+138,C0139,Saanvi Khan,Consumer,2024-09-19,104,25,646875.22,3,5,5,Loyal
+46,C0047,Rohan Singh,Startup,2024-09-20,103,9,225834.89,3,3,3,Potential Loyalists
+250,C0251,Sneha Sharma,Startup,2024-09-21,102,5,131315.17,3,2,3,Potential Loyalists
+566,C0567,Aditya Reddy,Corporate,2024-09-23,100,19,470340.85,3,4,4,Loyal
+204,C0205,Ananya Nair,Consumer,2024-09-23,100,20,525572.04,3,4,5,Loyal
+555,C0556,Aarav Rao,Consumer,2024-09-24,99,8,114598.37,3,3,2,Potential Loyalists
+433,C0434,Arjun Saxena,Corporate,2024-09-24,99,18,380308.67,3,4,4,Loyal
+476,C0477,Saanvi Patel,Startup,2024-09-24,99,31,697630.81,3,5,5,Loyal
+153,C0154,Aditya Bose,Consumer,2024-09-25,98,4,61171.32,3,2,2,Potential Loyalists
+297,C0298,Sneha Verma,Consumer,2024-09-27,96,4,43498.2,3,2,1,Potential Loyalists
+481,C0482,Ishaan Patel,Consumer,2024-09-30,93,1,4134.75,3,1,1,Potential Loyalists
+414,C0415,Meera Rao,Startup,2024-10-04,89,17,252495.6,3,4,4,Loyal
+52,C0053,Arjun Saxena,Startup,2024-10-05,88,36,836430.94,3,5,5,Loyal
+303,C0304,Vivaan Kumar,Startup,2024-10-05,88,38,1046661.35,3,5,5,Loyal
+235,C0236,Meera Malhotra,Startup,2024-10-07,86,44,828402.92,3,5,5,Loyal
+148,C0149,Isha Bose,Consumer,2024-10-08,85,4,164627.94,3,2,3,Potential Loyalists
+106,C0107,Priya Das,Consumer,2024-10-09,84,3,19995.61,3,1,1,Potential Loyalists
+298,C0299,Kabir Malhotra,Consumer,2024-10-09,84,6,103316.62,3,3,2,Potential Loyalists
+114,C0115,Rahul Das,Startup,2024-10-09,84,6,169969.59,3,3,3,Potential Loyalists
+518,C0519,Saanvi Singh,Startup,2024-10-12,81,17,336035.25,3,4,4,Loyal
+259,C0260,Rohan Saxena,Startup,2024-10-16,77,33,405529.22,3,5,4,Loyal
+5,C0006,Neha Iyer,Corporate,2024-10-17,76,40,1178606.6,3,5,5,Loyal
+437,C0438,Ishaan Kumar,Startup,2024-10-18,75,18,333099.71,3,4,4,Loyal
+217,C0218,Arjun Mehta,Corporate,2024-10-19,74,1,15498.62,3,1,1,Potential Loyalists
+88,C0089,Diya Bose,Startup,2024-10-19,74,20,568249.05,3,4,5,Loyal
+8,C0009,Ishaan Joshi,Startup,2024-10-21,72,4,67411.53,3,2,2,Potential Loyalists
+398,C0399,Tara Kumar,Consumer,2024-10-23,70,7,89281.44,3,3,2,Potential Loyalists
+442,C0443,Kavya Kumar,Corporate,2024-10-27,66,1,19632.0,3,1,1,Potential Loyalists
+112,C0113,Kabir Patel,Corporate,2024-10-27,66,1,21272.53,3,1,1,Potential Loyalists
+495,C0496,Kavya Saxena,Corporate,2024-10-29,64,1,8649.22,3,1,1,Potential Loyalists
+260,C0261,Priya Das,Consumer,2024-10-29,64,5,124496.82,3,2,2,Potential Loyalists
+435,C0436,Vivaan Kumar,Consumer,2024-10-29,64,40,901886.67,3,5,5,Loyal
+170,C0171,Isha Rao,Startup,2024-10-30,63,38,689692.81,3,5,5,Loyal
+55,C0056,Saanvi Bose,Consumer,2024-10-30,63,60,1377074.3,3,5,5,Loyal
+462,C0463,Sneha Joshi,Startup,2024-11-01,61,5,57516.33,3,2,2,Potential Loyalists
+210,C0211,Nikhil Jain,Consumer,2024-11-02,60,19,507520.85,3,4,5,Loyal
+21,C0022,Isha Gupta,Startup,2024-11-02,60,21,377784.3,3,4,4,Loyal
+345,C0346,Sneha Rao,Consumer,2024-11-03,59,1,18638.56,3,1,1,Potential Loyalists
+411,C0412,Tara Kumar,Consumer,2024-11-03,59,4,94033.13,3,2,2,Potential Loyalists
+272,C0273,Riya Reddy,Startup,2024-11-03,59,5,242756.77,3,2,4,Potential Loyalists
+311,C0312,Arjun Chopra,Startup,2024-11-03,59,6,108052.3,3,3,2,Potential Loyalists
+142,C0143,Tara Verma,Startup,2024-11-04,58,14,645139.4,3,4,5,Loyal
+143,C0144,Nikhil Rao,Startup,2024-11-05,57,1,13131.6,4,1,1,New / Promising
+288,C0289,Diya Rao,Consumer,2024-11-05,57,3,29435.08,4,2,1,New / Promising
+174,C0175,Ananya Chopra,Startup,2024-11-05,57,4,226048.04,4,2,3,New / Promising
+94,C0095,Arjun Jain,Consumer,2024-11-05,57,5,132318.15,4,2,3,New / Promising
+51,C0052,Arjun Bose,Corporate,2024-11-05,57,6,30578.65,4,2,1,New / Promising
+478,C0479,Aditya Khan,Corporate,2024-11-05,57,29,753343.71,4,5,5,Champions
+588,C0589,Kabir Reddy,Startup,2024-11-06,56,10,84887.62,4,3,2,Potential Loyalists
+320,C0321,Sneha Patel,Corporate,2024-11-08,54,2,39551.8,4,1,1,New / Promising
+14,C0015,Rohan Iyer,Consumer,2024-11-08,54,4,109814.34,4,2,2,New / Promising
+202,C0203,Vivaan Bose,Startup,2024-11-08,54,4,132539.82,4,2,3,New / Promising
+307,C0308,Isha Saxena,Startup,2024-11-08,54,8,187992.62,4,3,3,Potential Loyalists
+401,C0402,Rohan Patel,Corporate,2024-11-09,53,9,276098.5,4,3,4,Potential Loyalists
+412,C0413,Saanvi Reddy,Corporate,2024-11-09,53,14,332843.17,4,4,4,Champions
+593,C0594,Ishaan Khan,Consumer,2024-11-09,53,16,465284.92,4,4,4,Champions
+231,C0232,Tara Kumar,Startup,2024-11-10,52,2,56121.25,4,1,2,New / Promising
+363,C0364,Priya Verma,Corporate,2024-11-11,51,2,33881.48,4,1,1,New / Promising
+553,C0554,Priya Gupta,Corporate,2024-11-11,51,2,126925.2,4,1,3,New / Promising
+344,C0345,Aarav Patel,Corporate,2024-11-13,49,10,112754.88,4,3,2,Potential Loyalists
+50,C0051,Kavya Das,Corporate,2024-11-14,48,2,40232.23,4,1,1,New / Promising
+526,C0527,Meera Kumar,Consumer,2024-11-14,48,27,846839.3,4,5,5,Champions
+438,C0439,Riya Patel,Consumer,2024-11-15,47,2,11105.91,4,1,1,New / Promising
+0,C0001,Diya Patel,Startup,2024-11-15,47,2,77658.35,4,1,2,New / Promising
+328,C0329,Rahul Das,Consumer,2024-11-15,47,11,125927.34,4,3,2,Potential Loyalists
+561,C0562,Tara Shah,Consumer,2024-11-15,47,40,765127.1,4,5,5,Champions
+425,C0426,Diya Bose,Corporate,2024-11-16,46,2,127140.81,4,1,3,New / Promising
+562,C0563,Ishaan Reddy,Startup,2024-11-16,46,4,183123.63,4,2,3,New / Promising
+115,C0116,Nikhil Singh,Consumer,2024-11-16,46,9,198966.4,4,3,3,Potential Loyalists
+552,C0553,Ishaan Chopra,Corporate,2024-11-16,46,10,236596.76,4,3,3,Potential Loyalists
+175,C0176,Ananya Joshi,Consumer,2024-11-17,45,8,85474.37,4,3,2,Potential Loyalists
+131,C0132,Ananya Joshi,Consumer,2024-11-17,45,9,352517.2,4,3,4,Potential Loyalists
+100,C0101,Kavya Patel,Startup,2024-11-17,45,13,287900.16,4,4,4,Champions
+473,C0474,Aditya Reddy,Consumer,2024-11-17,45,14,358760.18,4,4,4,Champions
+373,C0374,Rahul Bose,Startup,2024-11-17,45,27,407020.33,4,5,4,Champions
+370,C0371,Arjun Patel,Startup,2024-11-18,44,12,290601.21,4,4,4,Champions
+37,C0038,Rohan Rao,Startup,2024-11-19,43,44,1247600.17,4,5,5,Champions
+426,C0427,Saanvi Sharma,Corporate,2024-11-20,42,3,176589.83,4,2,3,New / Promising
+389,C0390,Nikhil Patel,Startup,2024-11-20,42,4,134066.97,4,2,3,New / Promising
+480,C0481,Riya Mehta,Startup,2024-11-20,42,6,61947.53,4,2,2,New / Promising
+69,C0070,Vivaan Bose,Startup,2024-11-21,41,8,205098.73,4,3,3,Potential Loyalists
+1,C0002,Tara Joshi,Consumer,2024-11-21,41,25,521657.44,4,5,5,Champions
+335,C0336,Priya Chopra,Consumer,2024-11-21,41,42,833688.49,4,5,5,Champions
+531,C0532,Nikhil Gupta,Startup,2024-11-22,40,12,281300.91,4,4,4,Champions
+18,C0019,Riya Sharma,Consumer,2024-11-22,40,13,471416.85,4,4,4,Champions
+110,C0111,Aarav Joshi,Corporate,2024-11-22,40,21,390030.84,4,4,4,Champions
+494,C0495,Sneha Jain,Consumer,2024-11-22,40,23,656490.28,4,5,5,Champions
+334,C0335,Sneha Patel,Startup,2024-11-23,39,28,970186.97,4,5,5,Champions
+109,C0110,Ananya Malhotra,Corporate,2024-11-25,37,1,3831.3,4,1,1,New / Promising
+507,C0508,Ananya Chopra,Consumer,2024-11-25,37,7,128808.69,4,3,3,Potential Loyalists
+45,C0046,Vivaan Saxena,Startup,2024-11-25,37,8,343621.66,4,3,4,Potential Loyalists
+329,C0330,Ishaan Nair,Corporate,2024-11-26,36,2,22377.2,4,1,1,New / Promising
+347,C0348,Neha Bose,Corporate,2024-11-26,36,3,62906.02,4,2,2,New / Promising
+513,C0514,Priya Saxena,Corporate,2024-11-26,36,20,365710.23,4,4,4,Champions
+240,C0241,Priya Mehta,Consumer,2024-11-26,36,31,508648.88,4,5,5,Champions
+102,C0103,Vivaan Jain,Startup,2024-11-27,35,15,349517.94,4,4,4,Champions
+234,C0235,Isha Bose,Startup,2024-11-27,35,29,539838.69,4,5,5,Champions
+229,C0230,Vivaan Malhotra,Consumer,2024-11-28,34,4,76947.92,4,2,2,New / Promising
+395,C0396,Riya Singh,Consumer,2024-11-28,34,7,100061.09,4,3,2,Potential Loyalists
+403,C0404,Aarav Gupta,Startup,2024-11-28,34,14,237294.35,4,4,3,Champions
+468,C0469,Sneha Rao,Corporate,2024-11-28,34,16,261855.81,4,4,4,Champions
+241,C0242,Ishaan Reddy,Consumer,2024-11-29,33,3,22241.25,4,1,1,New / Promising
+331,C0332,Riya Patel,Startup,2024-11-29,33,5,317583.2,4,2,4,New / Promising
+535,C0536,Diya Nair,Corporate,2024-11-29,33,10,100334.7,4,3,2,Potential Loyalists
+405,C0406,Nikhil Reddy,Corporate,2024-11-30,32,2,49008.33,4,1,2,New / Promising
+132,C0133,Neha Kumar,Consumer,2024-11-30,32,4,54487.01,4,2,2,New / Promising
+543,C0544,Ishaan Shah,Startup,2024-12-01,31,10,99628.6,4,3,2,Potential Loyalists
+243,C0244,Aarav Rao,Startup,2024-12-01,31,17,302253.17,4,4,4,Champions
+374,C0375,Meera Iyer,Consumer,2024-12-01,31,31,769334.71,4,5,5,Champions
+43,C0044,Kavya Mehta,Corporate,2024-12-02,30,6,101605.92,4,3,2,Potential Loyalists
+275,C0276,Diya Iyer,Consumer,2024-12-02,30,12,260585.38,4,4,4,Champions
+386,C0387,Diya Iyer,Startup,2024-12-03,29,2,19044.47,4,1,1,New / Promising
+236,C0237,Arjun Joshi,Consumer,2024-12-03,29,3,63348.41,4,2,2,New / Promising
+382,C0383,Nikhil Nair,Corporate,2024-12-03,29,4,62553.34,4,2,2,New / Promising
+483,C0484,Kavya Singh,Consumer,2024-12-03,29,18,381029.75,4,4,4,Champions
+482,C0483,Meera Kumar,Startup,2024-12-03,29,20,377145.64,4,4,4,Champions
+228,C0229,Kavya Nair,Startup,2024-12-03,29,52,1701465.76,4,5,5,Champions
+460,C0461,Ananya Patel,Consumer,2024-12-04,28,2,8480.91,4,1,1,New / Promising
+158,C0159,Ishaan Reddy,Consumer,2024-12-05,27,4,47168.1,4,2,1,New / Promising
+212,C0213,Aditya Patel,Corporate,2024-12-05,27,10,407923.05,4,3,4,Potential Loyalists
+383,C0384,Tara Malhotra,Corporate,2024-12-05,27,23,559946.92,4,5,5,Champions
+139,C0140,Priya Kumar,Corporate,2024-12-05,27,24,832089.25,4,5,5,Champions
+499,C0500,Kabir Chopra,Startup,2024-12-06,26,3,35301.4,4,2,1,New / Promising
+33,C0034,Kabir Khan,Corporate,2024-12-06,26,5,242408.9,4,2,3,New / Promising
+302,C0303,Nikhil Nair,Consumer,2024-12-06,26,9,198372.62,4,3,3,Potential Loyalists
+296,C0297,Vivaan Das,Corporate,2024-12-06,26,58,1291755.02,4,5,5,Champions
+269,C0270,Ananya Kumar,Consumer,2024-12-07,25,8,107505.33,4,3,2,Potential Loyalists
+508,C0509,Rohan Jain,Corporate,2024-12-07,25,13,242811.68,4,4,4,Champions
+285,C0286,Sneha Saxena,Corporate,2024-12-07,25,15,330584.83,4,4,4,Champions
+150,C0151,Kavya Saxena,Corporate,2024-12-07,25,21,353701.75,4,4,4,Champions
+393,C0394,Rohan Nair,Consumer,2024-12-07,25,36,1214159.93,4,5,5,Champions
+44,C0045,Kavya Joshi,Consumer,2024-12-08,24,7,205393.91,4,3,3,Potential Loyalists
+427,C0428,Priya Sharma,Consumer,2024-12-08,24,14,237913.75,4,4,3,Champions
+501,C0502,Rahul Gupta,Corporate,2024-12-08,24,31,533760.08,4,5,5,Champions
+145,C0146,Kavya Kumar,Startup,2024-12-08,24,48,1227789.37,4,5,5,Champions
+127,C0128,Ananya Khan,Startup,2024-12-09,23,3,88172.9,4,2,2,New / Promising
+295,C0296,Ishaan Chopra,Startup,2024-12-09,23,8,144439.5,4,3,3,Potential Loyalists
+134,C0135,Vivaan Singh,Corporate,2024-12-09,23,9,399131.24,4,3,4,Potential Loyalists
+362,C0363,Sneha Khan,Consumer,2024-12-10,22,4,118336.88,4,2,2,New / Promising
+340,C0341,Diya Das,Consumer,2024-12-10,22,5,58460.2,4,2,2,New / Promising
+598,C0599,Isha Das,Consumer,2024-12-10,22,5,83915.53,4,2,2,New / Promising
+384,C0385,Ishaan Patel,Corporate,2024-12-10,22,5,93927.37,4,2,2,New / Promising
+549,C0550,Riya Rao,Corporate,2024-12-10,22,12,123479.91,4,4,2,Champions
+387,C0388,Rohan Reddy,Startup,2024-12-10,22,34,614175.2,4,5,5,Champions
+581,C0582,Tara Das,Startup,2024-12-11,21,3,26006.3,4,1,1,New / Promising
+589,C0590,Ananya Bose,Consumer,2024-12-11,21,9,157270.89,4,3,3,Potential Loyalists
+592,C0593,Tara Joshi,Consumer,2024-12-11,21,9,200190.29,4,3,3,Potential Loyalists
+6,C0007,Arjun Rao,Consumer,2024-12-11,21,11,305042.51,5,4,4,Champions
+113,C0114,Ishaan Bose,Consumer,2024-12-11,21,36,756321.64,5,5,5,Champions
+211,C0212,Meera Shah,Startup,2024-12-12,20,4,32561.12,5,2,1,New / Promising
+451,C0452,Aarav Singh,Consumer,2024-12-13,19,17,492621.42,5,4,4,Champions
+280,C0281,Aditya Nair,Consumer,2024-12-13,19,18,429206.44,5,4,4,Champions
+82,C0083,Kavya Verma,Corporate,2024-12-13,19,45,1107660.55,5,5,5,Champions
+332,C0333,Arjun Jain,Corporate,2024-12-14,18,16,270383.12,5,4,4,Champions
+371,C0372,Tara Iyer,Corporate,2024-12-14,18,82,1635421.19,5,5,5,Champions
+75,C0076,Arjun Das,Startup,2024-12-15,17,18,312865.11,5,4,4,Champions
+232,C0233,Meera Singh,Corporate,2024-12-15,17,20,618114.15,5,4,5,Champions
+93,C0094,Nikhil Patel,Consumer,2024-12-15,17,53,1412925.81,5,5,5,Champions
+569,C0570,Nikhil Rao,Consumer,2024-12-15,17,101,2238426.65,5,5,5,Champions
+26,C0027,Riya Mehta,Consumer,2024-12-16,16,1,22392.24,5,1,1,New / Promising
+2,C0003,Diya Verma,Startup,2024-12-16,16,12,188457.38,5,4,3,Champions
+108,C0109,Aarav Malhotra,Corporate,2024-12-16,16,13,185523.72,5,4,3,Champions
+434,C0435,Kavya Gupta,Startup,2024-12-16,16,75,1836663.39,5,5,5,Champions
+530,C0531,Tara Saxena,Startup,2024-12-17,15,11,320076.33,5,4,4,Champions
+571,C0572,Ananya Khan,Consumer,2024-12-17,15,25,764856.55,5,5,5,Champions
+208,C0209,Riya Das,Startup,2024-12-18,14,6,205186.99,5,3,3,Potential Loyalists
+597,C0598,Neha Chopra,Corporate,2024-12-18,14,9,281832.94,5,3,4,Potential Loyalists
+465,C0466,Sneha Singh,Corporate,2024-12-18,14,13,304329.39,5,4,4,Champions
+463,C0464,Rahul Saxena,Consumer,2024-12-18,14,13,359543.47,5,4,4,Champions
+472,C0473,Kavya Patel,Startup,2024-12-18,14,18,673154.48,5,4,5,Champions
+574,C0575,Ananya Verma,Corporate,2024-12-18,14,21,540281.06,5,4,5,Champions
+361,C0362,Ishaan Verma,Corporate,2024-12-18,14,23,531187.58,5,5,5,Champions
+101,C0102,Meera Singh,Startup,2024-12-18,14,31,928185.88,5,5,5,Champions
+455,C0456,Riya Reddy,Consumer,2024-12-19,13,23,544130.69,5,5,5,Champions
+39,C0040,Neha Verma,Corporate,2024-12-19,13,62,1411245.96,5,5,5,Champions
+209,C0210,Meera Gupta,Corporate,2024-12-20,12,5,275598.93,5,2,4,New / Promising
+457,C0458,Isha Verma,Consumer,2024-12-20,12,9,184372.05,5,3,3,Potential Loyalists
+573,C0574,Rohan Kumar,Consumer,2024-12-20,12,48,1162218.72,5,5,5,Champions
+496,C0497,Kavya Saxena,Consumer,2024-12-20,12,69,1382470.3,5,5,5,Champions
+185,C0186,Ishaan Chopra,Startup,2024-12-21,11,5,132653.79,5,2,3,New / Promising
+486,C0487,Nikhil Iyer,Corporate,2024-12-21,11,5,142880.6,5,2,3,New / Promising
+459,C0460,Isha Kumar,Corporate,2024-12-21,11,38,1080467.98,5,5,5,Champions
+31,C0032,Diya Patel,Corporate,2024-12-21,11,46,814114.79,5,5,5,Champions
+183,C0184,Kabir Reddy,Startup,2024-12-21,11,100,2557522.41,5,5,5,Champions
+226,C0227,Meera Malhotra,Consumer,2024-12-22,10,5,142191.16,5,2,3,New / Promising
+129,C0130,Vivaan Saxena,Startup,2024-12-22,10,6,154262.54,5,3,3,Potential Loyalists
+233,C0234,Rohan Verma,Startup,2024-12-22,10,8,231484.25,5,3,3,Potential Loyalists
+532,C0533,Isha Verma,Corporate,2024-12-22,10,16,426809.61,5,4,4,Champions
+253,C0254,Meera Singh,Startup,2024-12-22,10,23,396406.0,5,5,4,Champions
+417,C0418,Aditya Malhotra,Startup,2024-12-23,9,19,327749.56,5,4,4,Champions
+271,C0272,Isha Patel,Corporate,2024-12-23,9,20,496399.62,5,4,4,Champions
+159,C0160,Aditya Das,Corporate,2024-12-23,9,26,495203.21,5,5,4,Champions
+488,C0489,Priya Nair,Consumer,2024-12-23,9,39,865043.37,5,5,5,Champions
+165,C0166,Aditya Sharma,Corporate,2024-12-23,9,52,964222.44,5,5,5,Champions
+268,C0269,Priya Jain,Corporate,2024-12-23,9,205,5929063.3,5,5,5,Champions
+181,C0182,Sneha Iyer,Corporate,2024-12-24,8,2,18966.17,5,1,1,New / Promising
+197,C0198,Diya Chopra,Consumer,2024-12-24,8,4,34673.49,5,2,1,New / Promising
+152,C0153,Tara Das,Corporate,2024-12-24,8,7,77680.71,5,3,2,Potential Loyalists
+180,C0181,Arjun Reddy,Consumer,2024-12-24,8,14,252565.75,5,4,4,Champions
+563,C0564,Priya Reddy,Corporate,2024-12-24,8,20,280366.07,5,4,4,Champions
+279,C0280,Saanvi Mehta,Consumer,2024-12-24,8,25,466746.81,5,5,4,Champions
+67,C0068,Kabir Khan,Consumer,2024-12-24,8,35,809252.89,5,5,5,Champions
+310,C0311,Diya Das,Corporate,2024-12-25,7,20,293459.77,5,4,4,Champions
+352,C0353,Diya Sharma,Startup,2024-12-25,7,21,339311.06,5,4,4,Champions
+353,C0354,Vivaan Kumar,Startup,2024-12-25,7,26,857700.7,5,5,5,Champions
+163,C0164,Rahul Saxena,Corporate,2024-12-25,7,30,633886.38,5,5,5,Champions
+12,C0013,Kavya Chopra,Startup,2024-12-25,7,32,538366.81,5,5,5,Champions
+567,C0568,Neha Malhotra,Startup,2024-12-25,7,55,1225999.06,5,5,5,Champions
+57,C0058,Neha Bose,Corporate,2024-12-26,6,8,270775.03,5,3,4,Potential Loyalists
+554,C0555,Nikhil Jain,Startup,2024-12-26,6,13,212527.05,5,4,3,Champions
+29,C0030,Neha Joshi,Startup,2024-12-26,6,22,431396.96,5,4,4,Champions
+359,C0360,Aditya Bose,Consumer,2024-12-26,6,27,479344.2,5,5,4,Champions
+512,C0513,Arjun Joshi,Corporate,2024-12-26,6,27,876575.88,5,5,5,Champions
+443,C0444,Rahul Rao,Consumer,2024-12-26,6,41,1028980.48,5,5,5,Champions
+220,C0221,Priya Rao,Startup,2024-12-26,6,53,1209084.54,5,5,5,Champions
+244,C0245,Aditya Joshi,Startup,2024-12-27,5,4,59323.95,5,2,2,New / Promising
+178,C0179,Tara Iyer,Consumer,2024-12-27,5,13,278890.41,5,4,4,Champions
+520,C0521,Aarav Kumar,Corporate,2024-12-27,5,18,452930.18,5,4,4,Champions
+484,C0485,Aarav Mehta,Consumer,2024-12-27,5,19,527656.56,5,4,5,Champions
+11,C0012,Riya Rao,Startup,2024-12-27,5,35,691060.35,5,5,5,Champions
+156,C0157,Aditya Rao,Consumer,2024-12-27,5,55,1367746.73,5,5,5,Champions
+196,C0197,Arjun Patel,Consumer,2024-12-27,5,61,1036128.02,5,5,5,Champions
+278,C0279,Kavya Gupta,Consumer,2024-12-27,5,99,1821925.46,5,5,5,Champions
+105,C0106,Ananya Joshi,Corporate,2024-12-28,4,3,104141.63,5,2,2,New / Promising
+309,C0310,Rahul Patel,Consumer,2024-12-28,4,6,67085.21,5,2,2,New / Promising
+596,C0597,Riya Shah,Startup,2024-12-28,4,6,140725.09,5,3,3,Potential Loyalists
+19,C0020,Rohan Khan,Consumer,2024-12-28,4,6,177813.73,5,3,3,Potential Loyalists
+333,C0334,Neha Gupta,Consumer,2024-12-28,4,7,118193.8,5,3,2,Potential Loyalists
+376,C0377,Meera Iyer,Consumer,2024-12-28,4,7,218707.06,5,3,3,Potential Loyalists
+360,C0361,Diya Reddy,Consumer,2024-12-28,4,12,262256.61,5,4,4,Champions
+448,C0449,Kavya Bose,Startup,2024-12-28,4,23,361371.39,5,5,4,Champions
+431,C0432,Kabir Jain,Startup,2024-12-28,4,34,887955.35,5,5,5,Champions
+34,C0035,Meera Shah,Corporate,2024-12-28,4,50,1026569.8,5,5,5,Champions
+169,C0170,Nikhil Reddy,Consumer,2024-12-28,4,119,2578267.03,5,5,5,Champions
+96,C0097,Priya Saxena,Corporate,2024-12-29,3,3,83468.11,5,2,2,New / Promising
+568,C0569,Isha Patel,Corporate,2024-12-29,3,5,86145.29,5,2,2,New / Promising
+392,C0393,Kavya Malhotra,Startup,2024-12-29,3,11,142665.86,5,3,3,Potential Loyalists
+586,C0587,Diya Reddy,Startup,2024-12-29,3,143,3314144.87,5,5,5,Champions
+66,C0067,Sneha Singh,Consumer,2024-12-30,2,23,717854.51,5,5,5,Champions
+314,C0315,Saanvi Chopra,Consumer,2024-12-30,2,24,601871.99,5,5,5,Champions
+337,C0338,Ishaan Nair,Startup,2024-12-30,2,37,1523423.07,5,5,5,Champions
+135,C0136,Neha Reddy,Startup,2024-12-30,2,43,1147407.81,5,5,5,Champions
+540,C0541,Sneha Mehta,Corporate,2024-12-30,2,46,1159864.71,5,5,5,Champions
+203,C0204,Kabir Khan,Consumer,2024-12-30,2,47,510604.65,5,5,5,Champions
+428,C0429,Neha Verma,Startup,2024-12-30,2,82,1879983.91,5,5,5,Champions
+343,C0344,Rahul Bose,Consumer,2024-12-30,2,171,3345960.52,5,5,5,Champions
+367,C0368,Ishaan Singh,Corporate,2024-12-31,1,4,62958.34,5,2,2,New / Promising
+413,C0414,Diya Khan,Corporate,2024-12-31,1,7,106712.43,5,3,2,Potential Loyalists
+515,C0516,Tara Joshi,Startup,2024-12-31,1,10,125845.45,5,3,2,Potential Loyalists
+53,C0054,Rohan Saxena,Consumer,2024-12-31,1,19,237355.57,5,4,3,Champions
+13,C0014,Diya Iyer,Startup,2024-12-31,1,22,354754.96,5,4,4,Champions
+533,C0534,Rahul Jain,Startup,2024-12-31,1,58,1839623.53,5,5,5,Champions

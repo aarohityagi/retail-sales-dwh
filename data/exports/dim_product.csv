@@ -1,0 +1,47 @@
+product_key,product_id,product_name,category,sub_category,unit_cost
+-1,UNKNOWN,Unknown,Unknown,Unknown,
+0,P001,Smartphone X1,Electronics,Phones,16147.2
+1,P002,Smartphone Lite,Electronics,Phones,8468.91
+2,P003,Flagship Pro,Electronics,Phones,39483.24
+3,P004,Laptop Air 13,Electronics,Laptops,32068.05
+4,P005,Laptop Pro 15,Electronics,Laptops,54092.78
+5,P006,Gaming Laptop G5,Electronics,Laptops,60384.09
+6,P007,Wireless Earbuds,Electronics,Audio,2783.17
+7,P008,Bluetooth Speaker,Electronics,Audio,1909.17
+8,P009,Studio Headphones,Electronics,Audio,6119.07
+9,P010,Ergo Office Chair,Furniture,Chairs,5429.01
+10,P011,Visitor Chair,Furniture,Chairs,2204.79
+11,P012,Gaming Chair,Furniture,Chairs,7831.65
+12,P013,Standing Desk,Furniture,Tables,11592.71
+13,P014,Coffee Table,Furniture,Tables,3655.46
+14,P015,Study Table,Furniture,Tables,4631.58
+15,P016,Bookshelf,Furniture,Storage,4371.15
+16,P017,Filing Cabinet,Furniture,Storage,3723.45
+17,P018,Wardrobe,Furniture,Storage,10229.49
+18,P019,Air Fryer,Appliances,Kitchen,5217.4
+19,P020,Mixer Grinder,Appliances,Kitchen,2767.85
+20,P021,Microwave,Appliances,Kitchen,6887.05
+21,P022,Split AC 1.5T,Appliances,Cooling,22343.54
+22,P023,Tower Fan,Appliances,Cooling,3427.48
+23,P024,Air Cooler,Appliances,Cooling,4981.53
+24,P025,Robot Vacuum,Appliances,Cleaning,12523.12
+25,P026,Vacuum Cleaner,Appliances,Cleaning,6945.85
+26,P027,Steam Mop,Appliances,Cleaning,4268.33
+27,P028,A4 Paper Ream,Stationery,Paper,205.52
+28,P029,Notebook Pack,Stationery,Paper,247.99
+29,P030,Sticky Notes,Stationery,Paper,124.8
+30,P031,Gel Pen Box,Stationery,Writing,175.35
+31,P032,Marker Set,Stationery,Writing,240.65
+32,P033,Fountain Pen,Stationery,Writing,726.26
+33,P034,Desk Organizer,Stationery,Organizers,566.77
+34,P035,File Folder Set,Stationery,Organizers,402.05
+35,P036,Planner 2024,Stationery,Organizers,520.82
+36,P037,USB-C Cable,Accessories,Cables,310.48
+37,P038,HDMI Cable,Accessories,Cables,487.76
+38,P039,Charging Dock,Accessories,Cables,1432.48
+39,P040,Laptop Backpack,Accessories,Bags,1675.17
+40,P041,Messenger Bag,Accessories,Bags,1526.36
+41,P042,Travel Duffel,Accessories,Bags,2136.37
+42,P043,Wireless Mouse,Accessories,Peripherals,642.26
+43,P044,Mechanical Keyboard,Accessories,Peripherals,2926.41
+44,P045,Webcam HD,Accessories,Peripherals,1855.13

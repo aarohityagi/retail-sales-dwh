@@ -1,0 +1,46 @@
+product_key,product_name,category,sales_rank,net_sales,profit,margin_pct,share_pct,cum_share_pct,abc_class
+4,Laptop Pro 15,Electronics,1,21344491.06,8470409.42,39.68,12.07,12.07,A
+5,Gaming Laptop G5,Electronics,2,19261627.78,7607498.41,39.5,10.89,22.95,A
+2,Flagship Pro,Electronics,3,16957210.59,7441749.75,43.89,9.59,32.54,A
+3,Laptop Air 13,Electronics,4,15342609.78,6459759.93,42.1,8.67,41.21,A
+1,Smartphone Lite,Electronics,5,9581764.15,3323239.67,34.68,5.42,46.63,A
+0,Smartphone X1,Electronics,6,7571444.2,2662695.37,35.17,4.28,50.91,A
+8,Studio Headphones,Electronics,7,7428484.24,2386370.57,32.12,4.2,55.11,A
+21,Split AC 1.5T,Appliances,8,6348995.84,2729342.36,42.99,3.59,58.7,A
+12,Standing Desk,Furniture,9,4797777.67,1830043.92,38.14,2.71,61.41,A
+25,Vacuum Cleaner,Appliances,10,4786319.87,1473149.42,30.78,2.71,64.11,A
+11,Gaming Chair,Furniture,11,4642294.18,1580119.03,34.04,2.62,66.74,A
+17,Wardrobe,Furniture,12,4400453.64,1577114.4,35.84,2.49,69.23,A
+18,Air Fryer,Appliances,13,4159506.11,1456892.92,35.03,2.35,71.58,A
+6,Wireless Earbuds,Electronics,14,4009289.9,1223336.73,30.51,2.27,73.84,A
+20,Microwave,Appliances,15,3994302.14,1480528.88,37.07,2.26,76.1,A
+9,Ergo Office Chair,Furniture,16,3297362.76,1283200.03,38.92,1.86,77.97,A
+7,Bluetooth Speaker,Electronics,17,3185004.05,1149828.81,36.1,1.8,79.77,A
+24,Robot Vacuum,Appliances,18,3135354.46,1344548.3,42.88,1.77,81.54,A
+23,Air Cooler,Appliances,19,2986558.34,1238041.31,41.45,1.69,83.23,B
+26,Steam Mop,Appliances,20,2966158.12,1143581.21,38.55,1.68,84.9,B
+14,Study Table,Furniture,21,2838518.63,944202.41,33.26,1.6,86.51,B
+15,Bookshelf,Furniture,22,2650357.36,1089856.82,41.12,1.5,88.01,B
+22,Tower Fan,Appliances,23,2582350.23,964579.66,37.35,1.46,89.47,B
+16,Filing Cabinet,Furniture,24,2333187.77,974128.52,41.75,1.32,90.79,B
+19,Mixer Grinder,Appliances,25,2106963.54,808841.89,38.39,1.19,91.98,B
+13,Coffee Table,Furniture,26,2083913.94,815469.31,39.13,1.18,93.15,B
+10,Visitor Chair,Furniture,27,1591501.44,586117.2,36.83,0.9,94.05,B
+42,Wireless Mouse,Accessories,28,1114884.98,394911.51,35.42,0.63,94.68,B
+41,Travel Duffel,Accessories,29,838839.97,319702.06,38.11,0.47,95.16,B
+37,HDMI Cable,Accessories,30,803220.52,237906.68,29.62,0.45,95.61,C
+32,Fountain Pen,Stationery,31,766207.53,331177.79,43.22,0.43,96.05,C
+33,Desk Organizer,Stationery,32,744728.34,268641.54,36.07,0.42,96.47,C
+43,Mechanical Keyboard,Accessories,33,725640.48,251562.06,34.67,0.41,96.88,C
+44,Webcam HD,Accessories,34,642294.8,243441.85,37.9,0.36,97.24,C
+39,Laptop Backpack,Accessories,35,607889.45,264479.6,43.51,0.34,97.58,C
+38,Charging Dock,Accessories,36,600793.7,252701.06,42.06,0.34,97.92,C
+40,Messenger Bag,Accessories,37,599691.74,178416.39,29.75,0.34,98.26,C
+36,USB-C Cable,Accessories,38,569454.93,209298.12,36.75,0.32,98.58,C
+35,Planner 2024,Stationery,39,509994.15,154794.9,30.35,0.29,98.87,C
+28,Notebook Pack,Stationery,40,399113.83,178650.72,44.76,0.23,99.1,C
+34,File Folder Set,Stationery,41,391994.54,124229.23,31.69,0.22,99.32,C
+31,Marker Set,Stationery,42,345245.84,135880.34,39.36,0.2,99.51,C
+27,A4 Paper Ream,Stationery,43,328158.87,131887.23,40.19,0.19,99.7,C
+30,Gel Pen Box,Stationery,44,311919.62,124821.17,40.02,0.18,99.88,C
+29,Sticky Notes,Stationery,45,218400.99,80247.39,36.74,0.12,100.0,C

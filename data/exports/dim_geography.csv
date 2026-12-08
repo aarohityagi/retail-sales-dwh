@@ -1,0 +1,12 @@
+geography_key,city,state,region
+-1,Unknown,Unknown,Unknown
+0,Patna,Bihar,East
+1,Bhubaneswar,Odisha,East
+2,Delhi,Delhi,North
+3,Jaipur,Rajasthan,North
+4,Bengaluru,Karnataka,South
+5,Kochi,Kerala,South
+6,Hyderabad,Telangana,South
+7,Ahmedabad,Gujarat,West
+8,Mumbai,Maharashtra,West
+9,Pune,Maharashtra,West
